@@ -18,10 +18,6 @@ def main():
     execute_from_command_line(sys.argv)
 
 
-# if __name__ == '__main__':
-#     main()
-    
-    # my choicee--------
 if __name__ == '__main__':
-    print("\nEmployee API: http://127.0.0.1:8000/api/employees/\n")
     main()
+    
