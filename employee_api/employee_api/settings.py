@@ -141,3 +141,5 @@ REST_FRAMEWORK = {
         'rest_framework_simplejwt.authentication.JWTAuthentication',
     ),
 }
+
+EXTERNAL_USERS_API_URL = "https://jsonplaceholder.typicode.com/users"
